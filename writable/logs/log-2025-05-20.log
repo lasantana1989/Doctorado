@@ -1,0 +1,13 @@
+ERROR - 2025-05-20 20:26:21 --> Error connecting to the database: Access denied for user '****'@'localhost' (using password: YES)
+CRITICAL - 2025-05-20 20:26:21 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+#0 /var/www/html/Doctorado/system/Database/BaseConnection.php(577): CodeIgniter\Database\BaseConnection->initialize()
+#1 /var/www/html/Doctorado/system/Database/BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query()
+#2 /var/www/html/Doctorado/system/Model.php(210): CodeIgniter\Database\BaseBuilder->get()
+#3 /var/www/html/Doctorado/system/BaseModel.php(622): CodeIgniter\Model->doFirst()
+#4 /var/www/html/Doctorado/app/Controllers/SeguridadUsuarioController.php(177): CodeIgniter\BaseModel->first()
+#5 /var/www/html/Doctorado/system/CodeIgniter.php(832): App\Controllers\SeguridadUsuarioController->entrarUsuario()
+#6 /var/www/html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

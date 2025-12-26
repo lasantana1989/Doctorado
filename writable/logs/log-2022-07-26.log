@@ -1,0 +1,111 @@
+CRITICAL - 2022-07-26 10:18:49 --> Undefined array key "id_evento"
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(152): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 152)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->inscripcion()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2022-07-26 10:20:16 --> Unknown column 'usuario_evento.id' in 'where clause'
+CRITICAL - 2022-07-26 10:20:16 --> Unknown column 'usuario_evento.id' in 'where clause'
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Model.php(142): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(523): CodeIgniter\Model->doFind(true, 'id_evento')
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(151): CodeIgniter\BaseModel->find('id_evento')
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->inscripcion()
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#9 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2022-07-26 10:27:45 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\Evento_add_form.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 18)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('Evento_add_form', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(155): view('Evento_add_form', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->inscripcion()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-07-26 11:12:32 --> Cannot use [] for reading
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->miseventos()
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2022-07-26 11:33:06 --> array_push(): Argument #1 ($array) must be of type array, null given
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(173): array_push(NULL, 'Procesando')
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->miseventos()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2022-07-26 11:48:57 --> Undefined variable $eventosList
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\EventosMisViews.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 46)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('EventosMisViews', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(156): view('EventosMisViews', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->inscripcion()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-07-26 11:49:06 --> Undefined variable $eventosList
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\EventosMisViews.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 46)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('EventosMisViews', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(156): view('EventosMisViews', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->inscripcion()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-07-26 11:50:34 --> Undefined variable $eventosList
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\EventosMisViews.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 46)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('EventosMisViews', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(156): view('EventosMisViews', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->inscripcion()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-07-26 12:13:17 --> Undefined variable $eventosList
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\EventosMostrar.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 22)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('EventosMostrar', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(157): view('EventosMostrar', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->inscripcion()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-07-26 12:18:07 --> Required parameter $error follows optional parameter $delete
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(264): CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Required parame...', 'C:\\xampp\\htdocs...', 169)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(264): include_once()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-07-26 12:18:12 --> Required parameter $error follows optional parameter $delete
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(264): CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Required parame...', 'C:\\xampp\\htdocs...', 169)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(264): include_once()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs...')
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

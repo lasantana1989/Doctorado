@@ -1,0 +1,76 @@
+CRITICAL - 2024-07-06 09:02:17 --> Array to string conversion
+#0 /var/www/html/public_html/Doctorado/app/Views/GrupoMostrarViews.php(39): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/public_html/Doctorado/system/View/View.php(210): include('...')
+#2 /var/www/html/public_html/Doctorado/system/View/View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /var/www/html/public_html/Doctorado/system/Common.php(1089): CodeIgniter\View\View->render()
+#4 /var/www/html/public_html/Doctorado/app/Controllers/GrupoController.php(166): view()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->mostrar()
+#6 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-07-06 09:06:23 --> Object of class CodeIgniter\HTTP\IncomingRequest could not be converted to string
+#0 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->eliminarAsignacion()
+#1 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#2 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#3 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-07-06 09:09:20 --> CodeIgniter\HTTP\Request::fetchGlobal(): Argument #3 ($filter) must be of type ?int, string given, called in /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php on line 588
+#0 /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php(588): CodeIgniter\HTTP\Request->fetchGlobal()
+#1 /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php(619): CodeIgniter\HTTP\IncomingRequest->getGet()
+#2 /var/www/html/public_html/Doctorado/app/Controllers/GrupoController.php(203): CodeIgniter\HTTP\IncomingRequest->getPostGet()
+#3 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->eliminarAsignacion()
+#4 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-07-06 09:09:58 --> CodeIgniter\HTTP\Request::fetchGlobal(): Argument #3 ($filter) must be of type ?int, string given, called in /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php on line 588
+#0 /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php(588): CodeIgniter\HTTP\Request->fetchGlobal()
+#1 /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php(619): CodeIgniter\HTTP\IncomingRequest->getGet()
+#2 /var/www/html/public_html/Doctorado/app/Controllers/GrupoController.php(203): CodeIgniter\HTTP\IncomingRequest->getPostGet()
+#3 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->eliminarAsignacion()
+#4 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-07-06 09:10:00 --> CodeIgniter\HTTP\Request::fetchGlobal(): Argument #3 ($filter) must be of type ?int, string given, called in /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php on line 588
+#0 /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php(588): CodeIgniter\HTTP\Request->fetchGlobal()
+#1 /var/www/html/public_html/Doctorado/system/HTTP/IncomingRequest.php(619): CodeIgniter\HTTP\IncomingRequest->getGet()
+#2 /var/www/html/public_html/Doctorado/app/Controllers/GrupoController.php(203): CodeIgniter\HTTP\IncomingRequest->getPostGet()
+#3 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->eliminarAsignacion()
+#4 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-07-06 09:57:51 --> Call to undefined method App\Models\GrupoCoordinadorModel::findFirst
+#0 /var/www/html/public_html/Doctorado/app/Controllers/GrupoController.php(204): CodeIgniter\Model->__call()
+#1 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->eliminarAsignacion()
+#2 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-07-06 23:19:49 --> Invalid file: Doctorado_add_form.php
+#0 C:\xampp\htdocs\Codeigniter\Doctorado\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Doctorado_add_f...')
+#1 C:\xampp\htdocs\Codeigniter\Doctorado\system\Common.php(1089): CodeIgniter\View\View->render('Doctorado_add_f...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\Doctorado\app\Controllers\DoctorandoController.php(84): view('Doctorado_add_f...', Array)
+#3 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(832): App\Controllers\DoctorandoController->addFormulario()
+#4 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DoctorandoController))
+#5 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\Doctorado\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-07-06 23:38:22 --> Unknown column 'id_prematricula' in 'field list'
+CRITICAL - 2024-07-06 23:38:22 --> Unknown column 'id_prematricula' in 'field list'
+#0 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO `do...', 0)
+#1 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `do...')
+#2 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `do...')
+#3 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\BaseBuilder.php(1771): CodeIgniter\Database\BaseConnection->query('INSERT INTO `do...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\Doctorado\system\Model.php(239): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\Codeigniter\Doctorado\system\BaseModel.php(738): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\Codeigniter\Doctorado\system\Model.php(625): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\xampp\htdocs\Codeigniter\Doctorado\system\BaseModel.php(658): CodeIgniter\Model->insert(Array, false)
+#8 C:\xampp\htdocs\Codeigniter\Doctorado\app\Controllers\DoctorandoController.php(109): CodeIgniter\BaseModel->save(Array)
+#9 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(832): App\Controllers\DoctorandoController->adicionarDoctorando()
+#10 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DoctorandoController))
+#11 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\Codeigniter\Doctorado\index.php(37): CodeIgniter\CodeIgniter->run()
+#13 {main}

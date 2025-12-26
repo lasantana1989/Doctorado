@@ -1,0 +1,34 @@
+ERROR - 2024-07-08 12:50:09 --> Unknown column 'delete' in 'where clause'
+CRITICAL - 2024-07-08 12:50:09 --> Unknown column 'delete' in 'where clause'
+#0 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\Codeigniter\Doctorado\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\Doctorado\system\Model.php(183): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\Codeigniter\Doctorado\system\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\Codeigniter\Doctorado\app\Controllers\DoctorandoController.php(236): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(832): App\Controllers\DoctorandoController->mostrar()
+#8 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DoctorandoController))
+#9 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\Codeigniter\Doctorado\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2024-07-08 22:07:30 --> Invalid file: TutorEliminadosViews.php
+#0 C:\xampp\htdocs\Codeigniter\Doctorado\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('TutorEliminados...')
+#1 C:\xampp\htdocs\Codeigniter\Doctorado\system\Common.php(1089): CodeIgniter\View\View->render('TutorEliminados...', Array, true)
+#2 C:\xampp\htdocs\Codeigniter\Doctorado\app\Controllers\TutorController.php(47): view('TutorEliminados...', Array)
+#3 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(832): App\Controllers\TutorController->eliminados()
+#4 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TutorController))
+#5 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\Codeigniter\Doctorado\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-07-08 22:13:37 --> Undefined variable $institucionesList
+#0 C:\xampp\htdocs\Codeigniter\Doctorado\app\Views\Tutor_add_form.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 103)
+#1 C:\xampp\htdocs\Codeigniter\Doctorado\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\Doctorado\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\Doctorado\system\Common.php(1089): CodeIgniter\View\View->render('Tutor_add_form', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\Doctorado\app\Controllers\TutorController.php(68): view('Tutor_add_form', Array)
+#5 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(832): App\Controllers\TutorController->addFormulario()
+#6 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TutorController))
+#7 C:\xampp\htdocs\Codeigniter\Doctorado\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\Doctorado\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}

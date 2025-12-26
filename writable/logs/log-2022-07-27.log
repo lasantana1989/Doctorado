@@ -1,0 +1,48 @@
+CRITICAL - 2022-07-27 11:20:54 --> Cannot access offset of type string on string
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('EventoDetalles', Array, true)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(48): view('EventoDetalles', Array)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->eventoDetalle()
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2022-07-27 11:48:09 --> Unknown column 'usuario_evento.id' in 'where clause'
+CRITICAL - 2022-07-27 11:48:09 --> Unknown column 'usuario_evento.id' in 'where clause'
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `usuario...', 0)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `usuario...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `usuario...')
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Database\BaseBuilder.php(1913): CodeIgniter\Database\BaseConnection->query('UPDATE `usuario...', Array, false)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Model.php(298): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(865): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(70): CodeIgniter\Model->update('1', Array)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->cancelar()
+#9 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#10 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2022-07-27 12:13:21 --> Undefined array key 0
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Views\EventosMisViews.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 54)
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Common.php(1089): CodeIgniter\View\View->render('EventosMisViews', Array, true)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(208): view('EventosMisViews', Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->miseventos()
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2022-07-27 12:47:21 --> smq}ioumeric is not a valid rule.
+#0 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Validation\Validation.php(300): CodeIgniter\Validation\Exceptions\ValidationException::forRuleNotFound('smq}i\x7Foumeric')
+#1 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Validation\Validation.php(157): CodeIgniter\Validation\Validation->processRules('nombre', 'nombre', 'pedagogia 2023', Array, Array)
+#2 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(1347): CodeIgniter\Validation\Validation->run(Array, NULL, NULL)
+#3 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\BaseModel.php(835): CodeIgniter\BaseModel->validate(Array)
+#4 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#5 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\app\Controllers\EventosController.php(124): CodeIgniter\Model->update('1', Array)
+#6 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(832): App\Controllers\EventosController->editarEvento()
+#7 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventosController))
+#8 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\Codeigniter\BibliotecaDigital\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 {main}

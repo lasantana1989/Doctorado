@@ -1,0 +1,63 @@
+CRITICAL - 2024-07-05 09:38:42 --> Undefined array key "nombre_grupo"
+#0 /var/www/html/public_html/Doctorado/app/Controllers/GrupoController.php(116): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->editarGrupo()
+#2 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-07-05 11:52:40 --> requiredvalid_email is not a valid rule.
+#0 /var/www/html/public_html/Doctorado/system/Validation/Validation.php(300): CodeIgniter\Validation\Exceptions\ValidationException::forRuleNotFound()
+#1 /var/www/html/public_html/Doctorado/system/Validation/Validation.php(157): CodeIgniter\Validation\Validation->processRules()
+#2 /var/www/html/public_html/Doctorado/system/BaseModel.php(1347): CodeIgniter\Validation\Validation->run()
+#3 /var/www/html/public_html/Doctorado/system/BaseModel.php(707): CodeIgniter\BaseModel->validate()
+#4 /var/www/html/public_html/Doctorado/system/Model.php(625): CodeIgniter\BaseModel->insert()
+#5 /var/www/html/public_html/Doctorado/system/BaseModel.php(658): CodeIgniter\Model->insert()
+#6 /var/www/html/public_html/Doctorado/app/Controllers/CoordinadorController.php(99): CodeIgniter\BaseModel->save()
+#7 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\CoordinadorController->adicionarCoordinador()
+#8 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#9 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#10 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2024-07-05 11:55:27 --> Undefined array key "id_grupo"
+#0 /var/www/html/public_html/Doctorado/app/Views/CoordinadorEliminadosViews.php(43): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/public_html/Doctorado/system/View/View.php(210): include('...')
+#2 /var/www/html/public_html/Doctorado/system/View/View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /var/www/html/public_html/Doctorado/system/Common.php(1089): CodeIgniter\View\View->render()
+#4 /var/www/html/public_html/Doctorado/app/Controllers/CoordinadorController.php(57): view()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\CoordinadorController->eliminados()
+#6 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-07-05 12:32:46 --> Undefined array key "nombre_grupo"
+#0 /var/www/html/public_html/Doctorado/app/Views/Grupo_edt_form.php(28): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/public_html/Doctorado/system/View/View.php(210): include('...')
+#2 /var/www/html/public_html/Doctorado/system/View/View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /var/www/html/public_html/Doctorado/system/Common.php(1089): CodeIgniter\View\View->render()
+#4 /var/www/html/public_html/Doctorado/app/Controllers/CoordinadorController.php(115): view()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\CoordinadorController->editarFormulario()
+#6 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-07-05 12:36:07 --> Undefined variable $grupoList
+#0 /var/www/html/public_html/Doctorado/app/Views/Coordinador_edt_form.php(96): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /var/www/html/public_html/Doctorado/system/View/View.php(210): include('...')
+#2 /var/www/html/public_html/Doctorado/system/View/View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 /var/www/html/public_html/Doctorado/system/Common.php(1089): CodeIgniter\View\View->render()
+#4 /var/www/html/public_html/Doctorado/app/Controllers/CoordinadorController.php(115): view()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\CoordinadorController->editarFormulario()
+#6 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-07-05 16:35:25 --> Cannot access offset of type string on string
+#0 /var/www/html/public_html/Doctorado/system/View/View.php(210): include()
+#1 /var/www/html/public_html/Doctorado/system/View/View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 /var/www/html/public_html/Doctorado/system/Common.php(1089): CodeIgniter\View\View->render()
+#3 /var/www/html/public_html/Doctorado/app/Controllers/GrupoController.php(164): view()
+#4 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(832): App\Controllers\GrupoController->mostrar()
+#5 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#6 /var/www/html/public_html/Doctorado/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /var/www/html/public_html/Doctorado/index.php(37): CodeIgniter\CodeIgniter->run()
+#8 {main}
